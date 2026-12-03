@@ -1,0 +1,291 @@
+============================================================================== 
+CHẶNG 2 · số liệu (sinh bởi work/analysis/chang2.py)
+==============================================================================
+
+## B2 · Tài khoản và dấu vết
+Tổng tài khoản (01): 2115 · có ≥1 dấu vết ở bất kỳ file 02/04/05/06/07/08: 686/2115 = 32.4%
+                  tk  co_dau_vet
+nhom_lop                        
+(không ghi)       53           9
+2A               148           0
+2B               148           1
+3A               329         108
+3B               328          61
+AI20K Level 2    362          17
+AI20K Level 3-4  721         487
+dev                5           3
+labcoach-k3       21           0
+dev: màn hình đã mở (02 view_opened): {'home': 27, 'classroom': 27, 'courses': 23, 'assessment': 18, 'progress': 14, 'feedback': 14, 'sandbox': 12}
+labcoach-k3: số dấu vết = 0
+(không ghi): ngày tạo: {'2026-09-15': 47, '2026-10-13': 2, '2026-09-12': 1, '2026-11-17': 1, '2026-11-26': 1, '2026-11-29': 1}
+(không ghi) có dấu vết: 9 người, dấu vết theo file: {'04': 191, '02': 56, '06': 33, '05': 30, '08': 3, '07': 2}
+  từng người (mã, ngày tạo, số dấu vết, khoảng ngày):
+   HV28D59A tạo 2026-09-15 · 22 dấu vết · 30/09→14/10 · màn: {'sandbox': 1} · chat 4
+   HV57AE2F tạo 2026-09-15 · 12 dấu vết · 14/10→15/10 · màn: {} · chat 0
+   HV5BB83D tạo 2026-11-26 · 20 dấu vết · 26/11→26/11 · màn: {'review-track': 1, 'classroom': 1} · chat 0
+   HV5C2EE7 tạo 2026-10-13 · 57 dấu vết · 13/10→14/10 · màn: {} · chat 6
+   HV730E6C tạo 2026-10-13 · 122 dấu vết · 13/10→14/10 · màn: {'classroom': 4, 'courses': 3, 'feedback': 2, 'home': 1} · chat 13
+   HV99A683 tạo 2026-11-29 · 6 dấu vết · 29/11→29/11 · màn: {} · chat 0
+   HVA13D3D tạo 2026-11-17 · 70 dấu vết · 17/11→18/11 · màn: {} · chat 1
+   HVA764D9 tạo 2026-09-15 · 1 dấu vết · 29/09→29/09 · màn: {} · chat 1
+   HVE1C9C5 tạo 2026-09-15 · 5 dấu vết · 18/09→19/09 · màn: {} · chat 5
+L1b QA-like: ngày nặng (≥500 dấu vết & ≥200 tua) = ['HV0C9965'] · chat ≥90% tự điền (≥20 tin) = ['HV0C9965', 'HV739156', 'HV88FD8F']
+   p99 số lần tua của một người-ngày = 40; 5 người-ngày tua nhiều nhất:
+                        n  seek
+ma_hv    d                     
+HV0C9965 2026-11-23  1226   285
+         2026-11-24   971   242
+HVBD83B3 2026-11-13   172   151
+HV54D5F1 2026-11-26   181   131
+HVFA5331 2026-11-24   333   102
+   => lọc theo hành vi: ['HV0C9965']
+
+## N1 · Lọc tài khoản (số chính tính với N2-B: dấu vết từ 06/10; xem hết = hợp đoạn ≥90%)
+                                 active  pairs  pair_comp  pct_pair  users_comp  pct_user_comp  ai_any  pct_ai_any  ai_self  pct_ai_self
+label                                                                                                                                   
+N1-A: bỏ dev + labcoach-k3          596   4951       2033      41.1         197           33.1     208        34.9      178         29.9
+N1-A + bỏ (không ghi)               589   4931       2032      41.2         196           33.3     205        34.8      175         29.7
+N1-A + bỏ QA-like                   595   4925       2011      40.8         196           32.9     207        34.8      178         29.9
+N1-B: A + (không ghi) + QA-like     588   4905       2010      41.0         195           33.2     204        34.7      175         29.8
+Số tài khoản bị loại: N1-A 26 · N1-B 80
+
+## N2 · Ai là người hoạt động (sau lọc N1-B)
+N2-A bất kỳ file, toàn bộ data (16/09→30/11): 673
+N2-B có dấu vết từ 06/10: 588 · N2-B2 thêm điều kiện phải có session_started từ 06/10: 572
+Người có chat từ 06/10 nhưng KHÔNG có phiên nào trong 02: 3 / 204
+Người N2-B không có phiên nào trong 02: 16 · dấu vết theo file của họ: {'04': 350, '02': 82, '06': 53, '05': 10}
+Chỉ hoạt động trước 06/10 (rơi khỏi B): 85 · dấu vết theo file: {'05': 306, '02': 105}
+  % dùng AI · mẫu số N2-A, chat cùng khoảng: tự viết 261/673 = 38.8% · tính cả tin bấm nút 290/673 = 43.1%
+  % dùng AI · mẫu số N2-B, chat cùng khoảng: tự viết 175/588 = 29.8% · tính cả tin bấm nút 204/588 = 34.7%
+  % dùng AI · mẫu số N2-B2, chat cùng khoảng: tự viết 172/572 = 30.1% · tính cả tin bấm nút 201/572 = 35.1%
+  [soát lỗi bản nháp] mẫu số N2-B nhưng lấy chat TOÀN KỲ (lệch khoảng): tự viết 185/588 = 31.5% · cả bấm nút 214/588 = 36.4% · số người N2-B chỉ có tin tự viết trước 06/10: 10
+
+## N3 · Xem hết (người hoạt động N2-B, video_opened từ 06/10)
+Cặp người×video có video_opened: 4936 · trong đó video không có độ dài: 31 cặp ( 6 video) -> loại khỏi mẫu số
+Lượt mở: 9573 · lượt mở / cặp: TB 1.94 · trung vị 1.0 · max 44
+Mẫu số cặp có độ dài: 4905
+L6b · 6 video thiếu do_dai_giay trong 03: ['d02-v02-double-diamond', 'd02-v03-automate-or-augment', 'd07-v04-chunking-la-gi', 'd07-v05-qua-to-hay-qua-nho', 'd07-v06-ba-nhom-chien-luoc', 'd07-v07-trinh-tu-chon-cach-chia'] · cặp bị ảnh hưởng (người N2-B, mở từ 06/10): 31 cặp, 14 người · trong đó có video_ended: 0
+   cách xử lý → % cặp xem hết: (1) loại khỏi mẫu số [chọn]: 2010/4905 = 41.0% · (2) giữ trong mẫu số, coi là chưa xem hết: 2010/4936 = 40.7% · (3) giữ, dùng video_ended cho riêng các cặp đó: 2010/4936 = 40.7%
+N3-A video_ended (≥1 lần) : 1954/4905 = 39.8%
+N3-B hợp đoạn ≥80%       : 2073/4905 = 42.3%
+N3-B hợp đoạn ≥90%       : 2010/4905 = 41.0%
+N3-B hợp đoạn ≥95%       : 1933/4905 = 39.4%
+Bẫy 1 · cộng thẳng đoạn (không gộp) >100%: 926/4905 = 18.9% · cộng thẳng ≥90%: 2068/4905 = 42.2%
+Bẫy 2 · có video_ended nhưng hợp đoạn <50%: 60 cặp · trong đó có tua vào 5% cuối: 14
+Số lần tua vào 5% cuối video (người N2-B, toàn kỳ): 127
+Đối chiếu số dò sơ (TOÀN BỘ data, chưa lọc): cộng thẳng >100%: 956/5030 = 19.0% · trên cặp có ≥1 đoạn: 956/2987 = 32.0% · ended mà hợp đoạn <50%: 72 · tua vào 5% cuối: 142
+Trên cặp có ≥1 đoạn (người N2-B): cộng thẳng >100%: 926/2912 = 31.8%
+Ma trận ended × hợp đoạn≥90%:
+cov>=90%  False  True 
+ended                 
+False      2799    152
+True         96   1858
+Đơn vị = mỗi lượt mở: hợp đoạn ≥90% trong lượt đó: 2124/9540 = 22.3% · lượt mở không phát giây nào: 5713/9540 = 59.9%
+Theo người (mẫu số = người N2-B có mở ≥1 video có độ dài): 583 · có ≥1 video hợp đoạn ≥90%: 195/583 = 33.4% · có ≥1 video_ended: 209/583 = 35.8% · mẫu số = mọi người N2-B: 195/588 = 33.2%
+
+## N4 · Ai dùng Sổ hiểu bài
+Mẫu số: tài khoản sau lọc 2035 · người hoạt động N2-B 588 · người hoạt động từ 17/11 313
+  tài khoản sau lọc KHÔNG có dấu vết nào · toàn kỳ (16/09–30/11): 1362/2035 = 66.9% · từ 06/10 (06/10–30/11): 1447/2035 = 71.1%
+  [luật cũ] viết = mọi dòng 07 hoặc mọi reviewed: 25 người · /hoạt động từ 17/11 25/313 = 8.0% · luật mới (che_do = viet): 25
+  mở tab: 112 người · /tài khoản 112/2035 = 5.5% · /hoạt động 112/588 = 19.0% · /hoạt động từ 17/11 112/313 = 35.8%
+  viết ≥1 ý (07 hoặc reviewed, che_do = viet): 25 người · /tài khoản 25/2035 = 1.2% · /hoạt động 25/588 = 4.3% · /hoạt động từ 17/11 25/313 = 8.0%
+  viết lại sau nhận xét: 16 người · /tài khoản 16/2035 = 0.8% · /hoạt động 16/588 = 2.7% · /hoạt động từ 17/11 16/313 = 5.1%
+  viết / mở: 25/112 = 22.3%
+  07: số ý 101 · che_do {'viet': 92, 'on_tap': 5} · so_lan_nho_nhan_xet>1: 36
+
+## N5 · Thế nào là quay lại (nhịp tuần)
+04 · ly_do_ghi của video_segments_flushed: {'hidden': 18197, 'pause': 8296, 'ended': 2264, 'unmount': 616} · hidden = 18197/29373 = 62.0% · dòng có cac_doan_da_xem rỗng = 17043/29373 = 58.0%
+   trong các dòng hidden, rỗng (không có đoạn mới): 15453/18197 = 84.9%
+L12 · bảng sự kiện (người N2-B, từ 06/10) · dòng / số dòng được tính là hoạt động học:
+                                 dong  tinh_la_hoc
+ev                                                
+04.video_segments_flushed       27009        11602
+06.lời AI                       16143            0
+04.video_opened                  9573            0
+04.video_seeked                  5206            0
+04.video_ended                   2195            0
+02.session_started               1874            0
+02.logged_in                     1789            0
+02.view_opened                   1357            0
+05.tin tự viết                   1110         1110
+08.so_hieu_bai_opened             464            0
+05.tin tự điền                    454            0
+08.so_hieu_bai_reviewed           164          164
+07.bản viết                       101          101
+08.so_hieu_bai_nghe_lai            56            0
+02.logged_out                      51            0
+08.so_hieu_bai_closed              19            0
+08.so_hieu_bai_on_tap_shown         7            0
+08.so_hieu_bai_bang_the_closed      3            0
+08.so_hieu_bai_bang_the_opened      3            0
+08.so_hieu_bai_on_tap_clicked       1            0
+Người-ngày có dấu vết: 2039 · KHÔNG có hoạt động học (chỉ phiên/màn hình/flush rỗng/lời AI hiện): 990/2039 = 48.6%
+Người-tuần có phiên: 872 · phiên/tuần TB 2.15 max 24 · ngày/tuần TB 1.47 · người-tuần có ≥2 phiên nhưng chỉ 1 ngày: 110/872 = 12.6%
+Cohort (tuần T2–CN của dấu vết ĐẦU TIÊN ở mọi file; chỉ người có dấu vết đầu từ 06/10): 560 người; bỏ 111 người có dấu vết đầu trước 06/10
+   Ngày tạo tài khoản ≠ ngày bắt đầu: người tạo 05/11 có dấu vết đầu tiên {datetime.date(2026, 11, 5): 31, datetime.date(2026, 11, 6): 20, datetime.date(2026, 11, 7): 1, datetime.date(2026, 11, 8): 19, datetime.date(2026, 11, 9): 153, datetime.date(2026, 11, 10): 96, datetime.date(2026, 11, 11): 42, datetime.date(2026, 11, 12): 40}
+
+Cohort · quay lại = có hoạt động học (L12: đoạn video mới, tin tự viết, bản viết / reviewed trong Sổ) · SỐ TUYỆT ĐỐI (cột k = tuần thứ k sau tuần đầu)
+k                      co_cohort    0      1     2     3    6
+cw                                                           
+2026-10-05/2026-10-11          3    0    0.0   0.0   0.0  0.0
+2026-10-12/2026-10-18         51   33    1.0   0.0   0.0  1.0
+2026-10-19/2026-10-25          1    0    0.0   0.0   0.0  NaN
+2026-10-26/2026-11-01          3    2    0.0   0.0   0.0  NaN
+2026-11-02/2026-11-08         71   42   33.0  17.0  21.0  NaN
+2026-11-09/2026-11-15        352  232  111.0  67.0   NaN  NaN
+2026-11-16/2026-11-22         23   13   10.0   NaN   NaN  NaN
+2026-11-23/2026-11-29         56   38    NaN   NaN   NaN  NaN
+Cohort · quay lại = có hoạt động học (L12: đoạn video mới, tin tự viết, bản viết / reviewed trong Sổ) · % trên cỡ cohort
+k                         0     1     2     3    6
+cw                                                
+2026-10-05/2026-10-11   0.0   0.0   0.0   0.0  0.0
+2026-10-12/2026-10-18  64.7   2.0   0.0   0.0  2.0
+2026-10-19/2026-10-25   0.0   0.0   0.0   0.0  NaN
+2026-10-26/2026-11-01  66.7   0.0   0.0   0.0  NaN
+2026-11-02/2026-11-08  59.2  46.5  23.9  29.6  NaN
+2026-11-09/2026-11-15  65.9  31.5  19.0   NaN  NaN
+2026-11-16/2026-11-22  56.5  43.5   NaN   NaN  NaN
+2026-11-23/2026-11-29  67.9   NaN   NaN   NaN  NaN
+Gộp mọi cohort quan sát được: {'W1': '155/504 = 30.8%', 'W2': '84/481 = 17.5%', 'W3': '21/129 = 16.3%'}
+
+Cohort · quay lại = [luật cũ bản nháp: mọi tin 05 + mọi sự kiện 08] · SỐ TUYỆT ĐỐI (cột k = tuần thứ k sau tuần đầu)
+k                      co_cohort    0      1     2     3    6
+cw                                                           
+2026-10-05/2026-10-11          3    0    0.0   0.0   0.0  0.0
+2026-10-12/2026-10-18         51   33    1.0   0.0   0.0  1.0
+2026-10-19/2026-10-25          1    0    0.0   0.0   0.0  NaN
+2026-10-26/2026-11-01          3    2    0.0   0.0   0.0  NaN
+2026-11-02/2026-11-08         71   42   33.0  17.0  21.0  NaN
+2026-11-09/2026-11-15        352  233  112.0  73.0   NaN  NaN
+2026-11-16/2026-11-22         23   15   10.0   NaN   NaN  NaN
+2026-11-23/2026-11-29         56   44    NaN   NaN   NaN  NaN
+Cohort · quay lại = [luật cũ bản nháp: mọi tin 05 + mọi sự kiện 08] · % trên cỡ cohort
+k                         0     1     2     3    6
+cw                                                
+2026-10-05/2026-10-11   0.0   0.0   0.0   0.0  0.0
+2026-10-12/2026-10-18  64.7   2.0   0.0   0.0  2.0
+2026-10-19/2026-10-25   0.0   0.0   0.0   0.0  NaN
+2026-10-26/2026-11-01  66.7   0.0   0.0   0.0  NaN
+2026-11-02/2026-11-08  59.2  46.5  23.9  29.6  NaN
+2026-11-09/2026-11-15  66.2  31.8  20.7   NaN  NaN
+2026-11-16/2026-11-22  65.2  43.5   NaN   NaN  NaN
+2026-11-23/2026-11-29  78.6   NaN   NaN   NaN  NaN
+Gộp mọi cohort quan sát được: {'W1': '156/504 = 31.0%', 'W2': '90/481 = 18.7%', 'W3': '21/129 = 16.3%'}
+
+Cohort · quay lại = có session_started · SỐ TUYỆT ĐỐI (cột k = tuần thứ k sau tuần đầu)
+k                      co_cohort    0     1     2     3    6
+cw                                                          
+2026-10-05/2026-10-11          3    1   0.0   0.0   0.0  0.0
+2026-10-12/2026-10-18         51   45   0.0   0.0   2.0  2.0
+2026-10-19/2026-10-25          1    1   0.0   0.0   0.0  NaN
+2026-10-26/2026-11-01          3    2   0.0   0.0   0.0  NaN
+2026-11-02/2026-11-08         71   70  43.0  18.0  18.0  NaN
+2026-11-09/2026-11-15        352  352  89.0  77.0   NaN  NaN
+2026-11-16/2026-11-22         23   23   8.0   NaN   NaN  NaN
+2026-11-23/2026-11-29         56   56   NaN   NaN   NaN  NaN
+Cohort · quay lại = có session_started · % trên cỡ cohort
+k                          0     1     2     3    6
+cw                                                 
+2026-10-05/2026-10-11   33.3   0.0   0.0   0.0  0.0
+2026-10-12/2026-10-18   88.2   0.0   0.0   3.9  3.9
+2026-10-19/2026-10-25  100.0   0.0   0.0   0.0  NaN
+2026-10-26/2026-11-01   66.7   0.0   0.0   0.0  NaN
+2026-11-02/2026-11-08   98.6  60.6  25.4  25.4  NaN
+2026-11-09/2026-11-15  100.0  25.3  21.9   NaN  NaN
+2026-11-16/2026-11-22  100.0  34.8   NaN   NaN  NaN
+2026-11-23/2026-11-29  100.0   NaN   NaN   NaN  NaN
+Gộp mọi cohort quan sát được: {'W1': '140/504 = 27.8%', 'W2': '95/481 = 19.8%', 'W3': '20/129 = 15.5%'}
+
+Cohort · quay lại = có dấu vết bất kỳ · SỐ TUYỆT ĐỐI (cột k = tuần thứ k sau tuần đầu)
+k                      co_cohort    0      1      2     3    6
+cw                                                            
+2026-10-05/2026-10-11          3    3    0.0    0.0   0.0  0.0
+2026-10-12/2026-10-18         51   51    6.0    1.0   2.0  2.0
+2026-10-19/2026-10-25          1    1    0.0    0.0   0.0  NaN
+2026-10-26/2026-11-01          3    3    0.0    0.0   0.0  NaN
+2026-11-02/2026-11-08         71   71   50.0   26.0  33.0  NaN
+2026-11-09/2026-11-15        352  352  153.0  142.0   NaN  NaN
+2026-11-16/2026-11-22         23   23   11.0    NaN   NaN  NaN
+2026-11-23/2026-11-29         56   56    NaN    NaN   NaN  NaN
+Cohort · quay lại = có dấu vết bất kỳ · % trên cỡ cohort
+k                          0     1     2     3    6
+cw                                                 
+2026-10-05/2026-10-11  100.0   0.0   0.0   0.0  0.0
+2026-10-12/2026-10-18  100.0  11.8   2.0   3.9  3.9
+2026-10-19/2026-10-25  100.0   0.0   0.0   0.0  NaN
+2026-10-26/2026-11-01  100.0   0.0   0.0   0.0  NaN
+2026-11-02/2026-11-08  100.0  70.4  36.6  46.5  NaN
+2026-11-09/2026-11-15  100.0  43.5  40.3   NaN  NaN
+2026-11-16/2026-11-22  100.0  47.8   NaN   NaN  NaN
+2026-11-23/2026-11-29  100.0   NaN   NaN   NaN  NaN
+Gộp mọi cohort quan sát được: {'W1': '220/504 = 43.7%', 'W2': '169/481 = 35.1%', 'W3': '35/129 = 27.1%'}
+
+## B1 · Bộ metric
+M2 Activation D7: người mới (dấu vết đầu từ 06/10 tới 23/11) xem hết (hợp đoạn ≥90%) ≥1 video trong 7 ngày: 158/507 = 31.2%
+   theo tuần cohort: {'2026-10-05/2026-10-11': '0/3 = 0.0%', '2026-10-12/2026-10-18': '8/51 = 15.7%', '2026-10-19/2026-10-25': '0/1 = 0.0%', '2026-10-26/2026-11-01': '1/3 = 33.3%', '2026-11-02/2026-11-08': '23/71 = 32.4%', '2026-11-09/2026-11-15': '120/352 = 34.1%', '2026-11-16/2026-11-22': '5/23 = 21.7%', '2026-11-23/2026-11-29': '1/3 = 33.3%'}
+M5 Chỉ báo sớm Day 0: người mới xem ≥50% (hợp đoạn) một video ngay trong ngày đầu: 103/560 = 18.4%
+   W1 (hoạt động học) | Day0 ≥50%=có: 41/95 = 43.2% · Day0 ≥50%=không: 114/409 = 27.9%
+   W1 (hoạt động học) | Activation D7=có: 99/157 = 63.1% · Activation D7=không: 56/347 = 16.1%
+   W1 (hoạt động học) | H1 · đạt ≥90% một video ngay trong tuần 0=có: 75/133 = 56.4% · H1 · đạt ≥90% một video ngay trong tuần 0=không: 80/371 = 21.6%
+H3 · người hoạt động học tuần 16–22/11: 141 · có so_hieu_bai_reviewed (che_do = viet) tuần đó: 6
+   quay lại tuần 23–29/11 | có viết sổ: 1/6 = 16.7% · không viết sổ: 44/135 = 32.6%
+   chỉ xét người có xem hết ≥1 video tuần 16–22/11 ( 92 ): viết sổ 1/4 = 25.0% · không viết 29/88 = 33.0%
+M1 North Star · Weekly Prepared Learners (WPL) và WAU theo tuần:
+                       WAU_phien  WAU_hoc  WPL_NSM  WPL/WAU_hoc %  nguoi_moi
+wk                                                                          
+2026-10-05/2026-10-11          3        2        0            0.0          3
+2026-10-12/2026-10-18         60       49       10           20.4         51
+2026-10-19/2026-10-25          3        4        2           50.0          1
+2026-10-26/2026-11-01          4        4        1           25.0          3
+2026-11-02/2026-11-08         73       43       17           39.5         71
+2026-11-09/2026-11-15        395      265      118           44.5        352
+2026-11-16/2026-11-22        130      141       94           66.7         23
+2026-11-23/2026-11-29        161      137       60           43.8         56
+M3 Engagement (người-tuần có hoạt động học, ≤ tuần 23–29/11): 645 · số video xem hết / người-tuần: TB 3.07 trung vị 0.0 · người-tuần có ≥1 video xem hết: 290/645 = 45.0% · dùng ≥2 tính năng: 202/645 = 31.3%
+   trước 16/11: TB 2.5 · từ 16/11: TB 3.82
+06 · vi_tri_trong_video_giay trống: 16416/16577 = 99.0% -> KHÔNG ghép theo vị trí được (thử ghép ±2 giây ra 0 khớp); ghép theo thời gian
+M6 Canh chừng · lần dừng trong 10 giây sau lời hỏi ngược (pause có đoạn mới, ≤10 giây sau một lời Ducky/Naveen): 565/6576 = 8.6% · mốc giả (dời lời AI +5 phút): 237/6576 = 3.6% · phần vượt mốc giả ≈ 5.0 điểm %
+   cửa sổ 5 giây: 187/6576 = 2.8% · mốc giả 134/6576 = 2.0% · vượt ≈ 0.8 điểm %
+   cửa sổ 30 giây: 1628/6576 = 24.8% · mốc giả 647/6576 = 9.8% · vượt ≈ 14.9 điểm %
+   theo tuần: {'2026-10-05/2026-10-11': '0/3 = 0.0%', '2026-10-12/2026-10-18': '1/68 = 1.5%', '2026-10-19/2026-10-25': '2/30 = 6.7%', '2026-10-26/2026-11-01': '0/8 = 0.0%', '2026-11-02/2026-11-08': '32/248 = 12.9%', '2026-11-09/2026-11-15': '258/2892 = 8.9%', '2026-11-16/2026-11-22': '166/2112 = 7.9%', '2026-11-23/2026-11-29': '100/1119 = 8.9%'}
+   cặp KHÔNG có lần dừng trong 10 giây sau lời hỏi ngược: xem hết ≥90% 1636/4429 = 36.9%
+   cặp CÓ có lần dừng trong 10 giây sau lời hỏi ngược: xem hết ≥90% 374/476 = 78.6%
+   Canh chừng phụ · tin có lan_hoi_thu_ve_cung_cau ≥1 (hỏi lại cùng câu): 59/219 = 26.9%
+M7 Trợ giảng AI · tỷ lệ đáp lại hỏi ngược: (người, lời Ducky/Naveen) được reply: 98/5648 = 1.74% · số người từng reply ≥1: 36 / 330 người từng thấy lời hỏi ngược
+   H2 · reply giới hạn 06/10–30/11 (cùng kỳ video): 167 tin · 40 người · [cũ, toàn kỳ]: 45 người
+   H2 · cặp của người CHƯA từng reply AI: xem hết ≥90% 1623/4215 = 38.5%
+   H2 · cặp của người CÓ từng reply AI: xem hết ≥90% 387/690 = 56.1%
+   H2 · trong người từng reply: cặp ở ngày học KHÔNG reply: xem hết 215/459 = 46.8%
+   H2 · trong người từng reply: cặp ở ngày học CÓ reply: xem hết 172/231 = 74.5%
+
+## Kiểm AI · % dùng trợ giảng AI (mẫu số người N2-B = 588 , chat từ 06/10)
+  tính cả tin bấm nút: 204/588 = 34.7%
+  chỉ tin tự viết (bỏ 2 mẫu câu tự điền): 175/588 = 29.8%
+  chỉ có tin bấm nút (không tự viết câu nào): 29 người
+  tin tự điền / tổng tin: 454/1564 = 29.0%
+  hỏi Snoop (kieu=question, tự viết): 171/588 = 29.1% · reply bạn học AI: 40/588 = 6.8%
+  trên toàn bộ tài khoản sau lọc: 175/2035 = 8.6%
+(bỏ qua ghi work/analysis/kiem_tay_10cap.md: nhóm đã điền kết luận tay, không ghi đè)
+
+## Kiểm tay · 10 cặp (random_state = 20 ) -> work/analysis/kiem_tay_10cap.md
+         ma_hv       video    dur  n_open  n_ended    cov  naive
+3393  HVA01FA2  d02-r2-v04  185.5       1      1.0  1.000  1.077
+1432  HV4056A5  d03-r2-v02  182.4       1      0.0  0.000  0.000
+1575  HV470EA3  d02-r2-v01  352.7       2      0.0  0.548  0.548
+1064  HV344230  d08-r1-v01  279.9       9      0.0  0.645  1.120
+1003  HV2FBEA3  d12-r1-v04  230.0       1      1.0  1.000  1.000
+5039  HVFF3C3A  d03-r2-v05  197.9       1      1.0  1.000  1.000
+120   HV063625  d04-r3-v04  150.4       1      1.0  1.000  1.000
+2472  HV702F6E  d04-r3-v04  150.4       1      1.0  1.000  1.160
+4025  HVC3A4A2  d07-r2-v02  227.3       1      1.0  1.000  1.164
+2442  HV6DCDA4  d26-r1-v04  628.2       1      0.0  0.000  0.000
+Ca khó chọn có chủ đích (mỗi loại 1 cặp, random_state = 20 ):
+                                        loai     ma_hv       video    dur  n_open  n_ended  n_seek  seek_end    cov  naive
+421       có video_ended nhưng hợp đoạn <50%  HV17810A  d09-r2-v02  217.7       4      1.0     3.0       0.0  0.432  0.432
+280   cộng thẳng >100% (nhưng hợp đoạn <90%)  HV0E5CE2  d27-r1-v02  420.4       3      3.0    31.0       0.0  0.625  1.038
+3549   hợp đoạn ≥90% mà không có video_ended  HVAB72D7  d02-r2-v02  192.4       4      0.0     3.0       0.0  0.968  1.600
+
+## Bổ sung · cặp có video_opened nhưng log KHÔNG ghi đoạn phát nào (độ phủ = 0): 1993/4905 = 40.6%
+   mở 1 lần: 1426/1993 = 71.6% · mọi lượt mở đều xem tiếp chỗ cũ (mo_tu_giay>0): 29/1993 = 1.5%
+   không có dòng flush nào: 1220/1993 = 61.2% · chỉ có flush 'hidden': 631/1993 = 31.7%
+   số người có ≥1 cặp như vậy: 507 / 583
