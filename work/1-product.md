@@ -20,19 +20,26 @@ Dùng thử ngày 03/12/2026 bằng tài khoản của nhóm. Bài: Lớp học 
 
 **Câu hỏi Snoop và câu trả lời** (ảnh chụp)
 
-> **Chưa có ảnh.** Bản trước trỏ tới `./img/snoop-1.png`, nhưng file và thư mục `work/img/` **không tồn tại** trong repo, nên ảnh bị vỡ. Nhóm cần chèn **ảnh chụp thật** câu mình hỏi Snoop và câu Snoop trả lời, lưu ở `work/img/snoop-1.png`, rồi thay dòng này bằng `![Câu hỏi về Deep Learning và câu trả lời của Snoop](./img/snoop-1.png)`. Không dùng ảnh minh họa hay ảnh dựng lại.
+![Người 1 hỏi Snoop "Vì sao Deep Learning tự học được đặc trưng?" ở bài Ngày 1, Snoop trả lời kèm hai nút nhảy tới mốc trong bài](./img/snoop-1.png)
+
+*Ảnh chụp bằng tài khoản của người 1, ngày 04/12/2026, 18:12. Người 1 hỏi lại câu đã hỏi ở buổi dùng thử 03/12, vì lần đó chưa chụp ảnh. Bài: Ngày 1 · AI & LLM Foundation.*
 
 **Bằng chứng còn thiếu so với Bước 1 của đề** (nhóm cần bổ sung bằng buổi dùng thử của chính mình):
 
 | Yêu cầu của đề | Hiện có | Còn thiếu |
 |---|---|---|
-| Ảnh chụp câu hỏi Snoop và câu trả lời | Không có file ảnh | Ảnh thật ở `work/img/snoop-1.png` |
+| Ảnh chụp câu hỏi Snoop và câu trả lời | **Đã có:** `work/img/snoop-1.png` (chụp 04/12, hỏi lại câu của buổi 03/12) | — |
 | Xem video ít nhất 3 phút | Ghi chép cho thấy phát liên tục từ 0:05 tới 2:39 (khoảng 2 phút 34 giây), rồi tua tới 3:16. Không có ghi chép nào cho thấy đã phát tổng cộng ≥3 phút | Ghi lại thời lượng đã xem thật, hoặc xem thêm cho đủ 3 phút |
 | Trả lời một câu hỏi bật lên giữa video (nếu có) | Chỉ ghi là data không có dấu vết của việc trả lời; không ghi rõ buổi thử có gặp câu hỏi bật lên hay không | Ghi rõ có gặp không, có trả lời không |
 | Bôi đen một câu trên slide và bấm hỏi | **Chưa làm** (bài là slide nên bước này áp dụng) | Làm thử, ghi câu tự điền hiện ra thế nào |
 | Mỗi người trong cặp tự làm bằng tài khoản của mình | Người 1 tự dùng thử ngày 03/12 bằng tài khoản của mình (Claude trình duyệt chỉ hỗ trợ ghi chép theo chỉ dẫn) | Người 2 tự dùng thử và ghi lại ít nhất phần khác với bảng trên |
 
-**Nhận xét:** Có giúp hiểu. Snoop tách rõ *ai* chọn đặc trưng (người thiết kế tay hay mạng tự học), nêu cái giá của DL (cần dữ liệu lớn, mạng sâu, GPU), và chỉ đúng mốc 02:30 / 04:46 để nghe lại. Nhưng mình "hiểu" chỉ là cảm nhận của mình. Log chỉ có `05.cau_ai_tra_loi`, tức là AI **đã trả lời**, không có dòng nào cho biết mình đã hiểu hay đã bấm nghe lại.
+**Nhận xét về ảnh (04/12):**
+- **Đúng điều được hỏi và rõ.** Snoop nói thẳng vào khác biệt cốt lõi: học máy thường thì người chọn đặc trưng, còn học sâu thì mạng nhiều tầng tự rút đặc trưng, tầng dưới bắt nét đơn giản, tầng trên ghép thành nét phức tạp. Có ví dụ lọc email rác, và chỉ ra chỗ trong bài (Phần 1, khoảng 02:30). Câu hỏi có ký tự gõ thừa ở cuối, Snoop vẫn hiểu đúng ý.
+- **Hai nút nhảy tới mốc "Phần 1 · 02:30" và "Phần 1 · 02:20"**, kèm dòng "Câu trả lời được grounding theo nội dung buổi học". Như dòng 14:37 của bản đồ dấu vết, bấm nút nhảy **không có sự kiện riêng**.
+- **Một dấu vết có thể nói sai, thấy ngay trên ảnh:** khung chat hiện cảnh báo đỏ "Phiên đăng nhập đã hết hạn, hãy đăng nhập lại", trong khi thanh trên vẫn ghi "Đã khôi phục phiên học" và "Đang đồng bộ trực tiếp", và Snoop vẫn trả lời. Nếu phiên đã hết hạn thật thì lượt hỏi này có thể không vào `05`, hoặc vào mà không khớp với `02`. Đây là câu nên hỏi dev khi kiểm tra độ đầy đủ của log.
+
+**Nhận xét buổi 03/12:** Có giúp hiểu. Snoop tách rõ *ai* chọn đặc trưng (người thiết kế tay hay mạng tự học), nêu cái giá của DL (cần dữ liệu lớn, mạng sâu, GPU), và chỉ đúng mốc 02:30 / 04:46 để nghe lại. Nhưng mình "hiểu" chỉ là cảm nhận của mình. Log chỉ có `05.cau_ai_tra_loi`, tức là AI **đã trả lời**, không có dòng nào cho biết mình đã hiểu hay đã bấm nghe lại.
 
 ## Core Action Card (Bước 2)
 
