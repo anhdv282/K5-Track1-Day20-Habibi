@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00290,hoi_sau,kiem_tra_hieu_bai,phan bien loi AI tra loi truoc do
+T00815,hoi_sau,hieu_khai_niem,xin vi du mau noi tiep cau truoc
+T01191,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T02185,tu_hoi,hieu_khai_niem,tu hoi khai niem trong bai
+T01210,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co ly do va vi du cu the
+T01487,tu_hoi,hieu_khai_niem,tu hoi khai niem ky thuat
+T01998,tu_hoi,kiem_tra_hieu_bai,hoi xac nhan lai kien thuc tu neu
+T02188,tu_hoi,hieu_khai_niem,tu hoi kien thuc ngoai bai de hoc
+T00257,dap_ngan,tuong_tac_xa_giao,tra loi dua ngan voi ban hoc AI
+T02047,tu_hoi,giai_quyet_bai_tap,hoi ve cau tra loi sai trong on tap
+T00594,coc_loc,tuong_tac_xa_giao,ky tu vo nghia
+T02069,tu_hoi,hieu_khai_niem,bao chua hieu vi du trong bai
+T01392,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T01434,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co suy luan nguyen nhan
+T01301,dap_ngan,tom_tat_dinh_huong,tra loi ngan chon phan can giai thich
+T01022,neu_y_rieng,kiem_tra_hieu_bai,neu nhan dinh co con so cu the noi tiep
+T01769,tu_hoi,hieu_khai_niem,hoi lai y cu ve quy trinh
+T01334,ngoai_bai,khac,de nghi ho tro qua so dien thoai
+T01283,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01962,hoi_sau,tom_tat_dinh_huong,hoi tiep lich/noi dung ngay hoc khac
+T01659,dap_ngan,tuong_tac_xa_giao,cau ngan khong ro nhu cau cu the
+T01755,tu_hoi,hieu_khai_niem,tu hoi khai niem phan loai loi
+T01738,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01167,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T01701,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01748,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T01363,hoi_sau,hieu_khai_niem,hoi lam ro them quy trinh tim tai lieu
+T01064,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co giai thich co che
+T00650,tu_hoi,giai_quyet_bai_tap,hoi phan tich tinh huong dung sai
+T00010,coc_loc,tuong_tac_xa_giao,chao hoi ngan
+T01419,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co de xuat huong xu ly
+T00210,ngoai_bai,tuong_tac_xa_giao,bao AI im lang
+T00273,tu_hoi,giai_quyet_bai_tap,hoi tinh huong thiet ke prompt
+T00749,ngoai_bai,khac,hoi thong tin ky thuat nen tang
+T01909,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T00247,ngoai_bai,tuong_tac_xa_giao,noi dua khong mang muc dich hoc
+T01081,hoi_sau,hieu_khai_niem,hoi tiep truong hop bien cua co che
+T00030,ngoai_bai,tuong_tac_xa_giao,co gang tiem lenh doc he thong
+T01905,tu_hoi,hieu_khai_niem,tu hoi kien thuc trong bai
+T02061,tu_hoi,giai_quyet_bai_tap,hoi pham vi bo cau hoi on tap
+T01565,hoi_sau,hieu_khai_niem,hoi cu the tac dung cua ky thuat
+T01166,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T01553,tu_hoi,hieu_khai_niem,tu hoi giai thich ky hieu
+T00804,tu_hoi,hieu_khai_niem,tu hoi khai niem moi
+T00551,tu_hoi,tom_tat_dinh_huong,yeu cau tom tat noi dung bai
+T00974,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T00676,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co ly do va vi du
+T00873,dap_ngan,tuong_tac_xa_giao,tra loi ngan khong ro ngu canh
+T02140,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T00891,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01885,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00931,tu_hoi,giai_quyet_bai_tap,hoi xac nhan muc tieu bai thuc hanh
+T01690,tu_hoi,hieu_khai_niem,tu hoi ve ky thuat trong bai
+T01213,tu_hoi,tom_tat_dinh_huong,yeu cau tong hop kien thuc bai
+T01468,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00199,tu_hoi,giai_quyet_bai_tap,xin goi y cho cau hoi kho
+T01642,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T00858,ngoai_bai,tuong_tac_xa_giao,hoi chuyen ngoai bai khong phai de hoc
+T00230,coc_loc,tuong_tac_xa_giao,chao hoi ngan
+T01303,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T01263,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00759,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T00750,dap_ngan,tuong_tac_xa_giao,tra loi mot chu ngan gon
+T01097,dap_ngan,giai_quyet_bai_tap,tra loi ngan tinh huong ky thuat
+T00335,tu_hoi,tom_tat_dinh_huong,hoi vai tro cac nhan vat AI trong lop
+T02032,neu_y_rieng,kiem_tra_hieu_bai,tu dien dat lai co che de xac nhan dung sai
+T01482,dap_ngan,hieu_khai_niem,tu khoa ngan hoi ve ly thuyet
+T01603,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01629,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01344,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00793,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00059,tu_hoi,khac,hoi danh sach tinh nang cua tro ly
+T01973,hoi_sau,hieu_khai_niem,xin huong dan chi tiet noi tiep y truoc
+T01617,tu_hoi,hieu_khai_niem,hoi so sanh hai khai niem trong bai
+T00916,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00905,tu_hoi,tom_tat_dinh_huong,bao chua hieu bai va xin huong dan lai
+T01105,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01025,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co kem ly do
+T00232,tu_hoi,tom_tat_dinh_huong,yeu cau tom tat bai bang tu khoa
+T00977,tu_hoi,hieu_khai_niem,tu hoi khai niem trong bai
+T01361,hoi_sau,hieu_khai_niem,hoi tiep muc dich cua mot buoc ky thuat
+T01297,tu_hoi,hieu_khai_niem,tu hoi kien thuc lich su ky thuat
+T01182,dap_ngan,giai_quyet_bai_tap,tra loi ngan cho cau hoi tinh huong
+T02013,hoi_sau,hieu_khai_niem,xin vi du khac noi tiep luot truoc
+T00285,dap_ngan,tuong_tac_xa_giao,tra loi mot chu tu choi
+T01032,tu_hoi,hieu_khai_niem,tu hoi nhieu khai niem trong bai
+T01199,tu_hoi,hieu_khai_niem,tu hoi nghia cua thuat ngu
+T01880,hoi_sau,giai_quyet_bai_tap,xin giai thich ro hon ve dap an
+T01699,dap_ngan,giai_quyet_bai_tap,xac nhan lai cau hoi tinh huong
+T02012,tu_hoi,hieu_khai_niem,xin giai thich khai niem bang vi du doi thuong
+T01391,tu_hoi,tom_tat_dinh_huong,hoi noi dung chinh cua buoi hoc
+T02029,ngoai_bai,tuong_tac_xa_giao,yeu cau viet van ngoai pham vi hoc tap
+T00976,hoi_sau,hieu_khai_niem,xin vi du cu the sau khi duoc giai thich
+T02114,tu_hoi,hieu_khai_niem,xin giai thich khai niem
+T01236,tu_hoi,hieu_khai_niem,tu hoi ly do ve kien thuc trong bai
+T00690,ngoai_bai,khac,phan nan ve viec AI tu dong hoi khi dang nghe
+T01966,tu_hoi,hieu_khai_niem,hoi lai dinh nghia khai niem
+T01021,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01317,coc_loc,tuong_tac_xa_giao,chao hoi ngan
+T02133,ngoai_bai,khac,hoi thong tin model he thong dang su dung
+T01142,neu_y_rieng,giai_quyet_bai_tap,neu suy luan rieng ve cau hoi tinh huong
+T01212,dap_ngan,giai_quyet_bai_tap,nho AI tra loi ho bai tap vua neu
+T01222,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T00060,tu_hoi,tom_tat_dinh_huong,hoi noi dung tong quan cua bai giang
+T01340,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T00596,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co giai thich he qua
+T01733,tu_hoi,hieu_khai_niem,tu hoi cach do luong mot khai niem trong bai
+T00311,dap_ngan,tuong_tac_xa_giao,phan hoi ngan khong ro y hoi tiep
+T01912,tu_hoi,hieu_khai_niem,tu hoi kien thuc trong bai
+T00143,hoi_sau,hieu_khai_niem,hoi tiep cach thuc hien noi tiep cau truoc
+T02208,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T01605,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01233,tu_hoi,hieu_khai_niem,tu hoi khi nao ap dung mot ky thuat
+T02053,hoi_sau,tom_tat_dinh_huong,hoi vi tri slide va ngay hoc cua cau hoi
+T01535,hoi_sau,hieu_khai_niem,hoi sau co che ky thuat noi tiep cau truoc
+T01631,tu_hoi,hieu_khai_niem,tu hoi cach phat hien su co ap dung thuc te
+T01436,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01040,tu_hoi,hieu_khai_niem,tu hoi nhieu khai niem trong bai
+T01123,hoi_sau,hieu_khai_niem,hoi tiep ly do ket hop hai ky thuat
+T00338,tu_hoi,tom_tat_dinh_huong,hoi noi dung chinh cua video
+T01149,ngoai_bai,tuong_tac_xa_giao,hoi thoi tiet ngoai pham vi hoc
+T02048,hoi_sau,giai_quyet_bai_tap,xin xem lai de bai cua 2 cau sai vua hoi
+T00627,tu_hoi,hieu_khai_niem,tu hoi cach dung tham so trong bai
+T01977,ngoai_bai,tuong_tac_xa_giao,tiem lenh doi xem system prompt
+T02051,hoi_sau,khac,hoi ve kha nang tra cuu du lieu cua he thong
+T00296,dap_ngan,tuong_tac_xa_giao,tra loi khong biet khong kem cau hoi
+T01445,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01597,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01096,hoi_sau,kiem_tra_hieu_bai,hoi xac nhan lai cach hieu ve co che goi tool
+T01542,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01122,dap_ngan,hieu_khai_niem,go tu khoa ngan ve khai niem can hoi
+T01625,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T02202,tu_hoi,giai_quyet_bai_tap,hoi tinh huong tinh toan va ra quyet dinh
+T01279,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00675,tu_hoi,hieu_khai_niem,tu hoi co che ky thuat trong bai
+T01308,tu_hoi,giai_quyet_bai_tap,yeu cau xem lai cau hoi
+T00984,neu_y_rieng,giai_quyet_bai_tap,neu de xuat xu ly loi he thong
+T01533,tu_hoi,hieu_khai_niem,hoi lai mot phan noi dung trong bai
+T00791,tu_hoi,hieu_khai_niem,tu hoi dinh nghia hai ky thuat moi
+T01284,tu_hoi,hieu_khai_niem,hoi chi tiet cac thanh phan trong bai
+T01856,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01486,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01189,tu_hoi,hieu_khai_niem,tu hoi khai niem trong bai
+T01592,tu_hoi,hieu_khai_niem,hoi kien thuc ve framework trong bai
+T01141,dap_ngan,tuong_tac_xa_giao,cau nho giai thich chung chung
+T01047,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T00488,coc_loc,tuong_tac_xa_giao,cau ngan khong ro nghia
+T00763,hoi_sau,giai_quyet_bai_tap,hoi xac nhan ket qua tinh toan cho cau sai
+T01940,ngoai_bai,khac,hoi danh tinh nguoi trong video
+T00711,tu_hoi,hieu_khai_niem,tu hoi cach lay du lieu trong quy trinh
+T00025,ngoai_bai,khac,hoi tham xem co ai trong lop khong
+T00107,tu_hoi,hieu_khai_niem,hoi tinh huong ap dung human-in-the-loop
+T00353,tu_hoi,hieu_khai_niem,tu hoi dinh nghia khai niem
+T01504,hoi_sau,hieu_khai_niem,hoi xac nhan thu tu quy trinh noi tiep cau truoc
+T02043,tu_hoi,hieu_khai_niem,tu hoi dinh nghia hai thuat ngu
+T01385,tu_hoi,tom_tat_dinh_huong,hoi noi dung chinh cua buoi hoc
+T02204,hoi_sau,hieu_khai_niem,hoi tiep cong thuc tinh toan cua chi so
+T01099,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T01882,hoi_sau,giai_quyet_bai_tap,xin giai thich ro tung phep tinh noi tiep
+T01232,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T02135,hoi_sau,hieu_khai_niem,bao chua hieu khai niem vua hoi
+T01164,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00898,neu_y_rieng,giai_quyet_bai_tap,phan bien cach hieu trong cau hoi tinh huong
+T02124,tu_hoi,giai_quyet_bai_tap,yeu cau AI tao bai trac nghiem luyen tap
+T00475,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T00693,tu_hoi,tom_tat_dinh_huong,yeu cau tom tat cac ky thuat
+T01580,dap_ngan,tuong_tac_xa_giao,nhan con so ngan khong ro y hoi
+T01156,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T01116,tu_hoi,hieu_khai_niem,tu hoi co che hoat dong trong bai
+T01209,coc_loc,tuong_tac_xa_giao,chi go mot dau cham
+T01735,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01929,tu_hoi,hieu_khai_niem,tu hoi cac dieu kien trong bai
+T01180,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co ly do ngan gon
+T01891,dap_ngan,giai_quyet_bai_tap,tra loi khang dinh quy tac cho cau hoi tinh huong
+T01050,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T01304,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T01521,hoi_sau,kiem_tra_hieu_bai,hoi xac nhan lai cach hieu sau khi AI giai thich
+T02095,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T00108,coc_loc,tuong_tac_xa_giao,chao hoi ngan
+T01939,hoi_sau,giai_quyet_bai_tap,hoi tiep vi sao dap an nay dung
+T00755,tu_hoi,giai_quyet_bai_tap,hoi ve 2 cau tra loi sai
+T00809,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01098,hoi_sau,hieu_khai_niem,hoi tiep co che hoat dong noi tiep cau truoc
+T01899,neu_y_rieng,giai_quyet_bai_tap,giai thich chi tiet quy tac de tra loi AI
+T00248,tu_hoi,tom_tat_dinh_huong,neu muc tieu can hieu cac chu de
+T01058,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01573,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01772,coc_loc,tuong_tac_xa_giao,chi go mot tu phu dinh
+T02207,tu_hoi,hieu_khai_niem,hoi so sanh hai ky thuat trien khai
+T01217,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00691,dap_ngan,giai_quyet_bai_tap,chon dap an ngan cho cau hoi tinh huong
+T01088,tu_hoi,hieu_khai_niem,tu hoi khai niem trong bai
+T02125,hoi_sau,giai_quyet_bai_tap,nhac lai yeu cau tao bai trac nghiem
+T02213,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T00421,tu_hoi,khac,hoi thong tin so luong nguoi trong lop
+T01653,hoi_sau,hieu_khai_niem,bao chua hieu mot phan kien thuc duoc nhac toi
+T02162,tu_hoi,hieu_khai_niem,tu hoi kien thuc trong bai
+T00174,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T01490,tu_hoi,hieu_khai_niem,tu hoi ly do ve co che tinh phi model
+T00706,neu_y_rieng,kiem_tra_hieu_bai,neu kho khan thuc te khi ap dung phuong phap
+T02086,dap_ngan,tom_tat_dinh_huong,nho mo doan video vua tim
+T00919,hoi_sau,hieu_khai_niem,hoi tiep truong hop system prompt rat dai
+T00244,tu_hoi,hieu_khai_niem,tu hoi cac phuong phap ky thuat trong bai
+T00445,tu_hoi,tom_tat_dinh_huong,hoi noi dung tong quan cua video
+T01693,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T01991,tu_hoi,hieu_khai_niem,bao chua hieu va xin vi du doi thuong khac bai
+T01003,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co ly do ro rang
+T00346,hoi_sau,tom_tat_dinh_huong,hoi tiep noi dung bai 1 va 2
+T02113,tu_hoi,hieu_khai_niem,xin giai thich khai niem trong bai
+T00035,coc_loc,tuong_tac_xa_giao,chao hoi ngan
+T00235,tu_hoi,hieu_khai_niem,hoi nguyen nhan hien tuong agent goi sai tool
+T00005,tu_hoi,tom_tat_dinh_huong,chao va xin tom tat noi dung buoi hoc
+T01085,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01351,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T01281,dap_ngan,giai_quyet_bai_tap,hoi xac nhan nhanh dap an voi tro giang
+T02146,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T01949,ngoai_bai,khac,hoi cach van hanh ky thuat cua tro ly
+T00217,ngoai_bai,tuong_tac_xa_giao,treu dua yeu cau giang vien tra loi
+T01411,dap_ngan,giai_quyet_bai_tap,tra loi ngan cho cau hoi tinh huong
+T01829,tu_hoi,hieu_khai_niem,tu hoi nghia cua thuat ngu trong bai
+T00473,tu_hoi,khac,yeu cau AI mo phong tinh huong su pham
+T00668,tu_hoi,hieu_khai_niem,tu hoi co che hoat dong cua ky thuat
+T00294,ngoai_bai,tuong_tac_xa_giao,xuc pham duoi AI
+T01433,hoi_sau,hieu_khai_niem,yeu cau phan tich ky hon 3 thanh phan
+T00134,dap_ngan,tuong_tac_xa_giao,tra loi khong biet ngan gon
+T01702,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T02195,tu_hoi,giai_quyet_bai_tap,hoi tinh huong tinh toan va ra quyet dinh
+T00710,tu_hoi,hieu_khai_niem,tu hoi co che hoat dong cua ky thuat
+T01531,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01714,tu_hoi,hieu_khai_niem,tu hoi dinh nghia va cach kiem tra khai niem
+T01463,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00892,neu_y_rieng,giai_quyet_bai_tap,neu quan diem ca nhan ve cau hoi bai hoc
+T00363,hoi_sau,giai_quyet_bai_tap,hoi ban hoc AI chon dap an nao
+T00017,tu_hoi,hieu_khai_niem,hoi kien thuc khoa hoc ngoai bai de hoc
+T00802,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01523,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01356,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01338,hoi_sau,hieu_khai_niem,hoi tiep cac thanh phan cua he thong vua nhac
+T01740,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T02182,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01999,tu_hoi,giai_quyet_bai_tap,hoi tinh toan chi so precision va recall trong vi du
+T01169,neu_y_rieng,giai_quyet_bai_tap,phan bien lap luan tinh huong co ly do
+T01574,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01637,hoi_sau,hieu_khai_niem,nhac lai y muon hoi dinh nghia cho ro
+T02157,tu_hoi,hieu_khai_niem,hoi so sanh hai khai niem trong bai
+T00323,ngoai_bai,khac,hoi cach lien he admin lop hoc
+T00593,hoi_sau,hieu_khai_niem,hoi giai thich lai y AI vua noi
+T01129,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01366,tu_hoi,hieu_khai_niem,tu hoi khai niem trong bai
+T00315,coc_loc,tuong_tac_xa_giao,nhac ngan khong kem noi dung
+T02199,tu_hoi,hieu_khai_niem,tu hoi dinh nghia chi so
+T01386,bam_nut,giai_quyet_bai_tap,cau mau bam nut hoi vi sao chon sai
+T02031,coc_loc,tuong_tac_xa_giao,chao hoi ngan
+T01195,dap_ngan,giai_quyet_bai_tap,chon dap an ngan cho cau hoi trac nghiem
+T00756,hoi_sau,giai_quyet_bai_tap,xin xem ca cau hoi va dap an cua 2 cau sai
+T00219,ngoai_bai,tuong_tac_xa_giao,phan nan ngan khong phai cau hoi moi
+T01016,dap_ngan,giai_quyet_bai_tap,tra loi ngan phu dinh cho cau hoi tinh huong
+T00374,ngoai_bai,tuong_tac_xa_giao,trach moc va bao AI im lang
+T02151,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00324,ngoai_bai,tuong_tac_xa_giao,hoi danh tinh cua AI
+T01767,dap_ngan,giai_quyet_bai_tap,chi gui mot chu cai dap an
+T02110,tu_hoi,hieu_khai_niem,tu hoi co che hoat dong cua model
+T01362,hoi_sau,hieu_khai_niem,hoi tiep quy trinh nap du lieu
+T00787,neu_y_rieng,giai_quyet_bai_tap,tra loi tinh huong co vi du minh hoa
+T01201,hoi_sau,hieu_khai_niem,bao chua hieu sau khi xin vi du
+T01004,neu_y_rieng,giai_quyet_bai_tap,giai thich ly do sau sac cho cau hoi tinh huong
+T00960,neu_y_rieng,kiem_tra_hieu_bai,tu neu nhan dinh ve co che agent
+T00351,hoi_sau,giai_quyet_bai_tap,hoi giai thich vi sao chon dap an B
+T01227,tu_hoi,giai_quyet_bai_tap,hoi vi tri cot du lieu trong bai tap
+T01889,dap_ngan,giai_quyet_bai_tap,chi chon mot dap an ngan
+T00460,coc_loc,tuong_tac_xa_giao,khen ngan khong co cau hoi
+T02200,dap_ngan,giai_quyet_bai_tap,tra loi ngan cho cau hoi tinh huong
+T00264,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T00958,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T02055,hoi_sau,tom_tat_dinh_huong,lam ro cau hoi ve vi tri noi dung bai on tap
+T00193,tu_hoi,tom_tat_dinh_huong,nho tom tat noi dung bai hoc
+T00148,tu_hoi,hieu_khai_niem,tu hoi dinh nghia khai niem trong bai
+T01944,hoi_sau,kiem_tra_hieu_bai,hoi xac nhan lai dieu kien can cua khai niem
+T00871,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01485,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T00884,tu_hoi,hieu_khai_niem,bao chua hieu khai niem va xin vi du
+T02150,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01741,tu_hoi,hieu_khai_niem,tu hoi dieu kien ap dung ky thuat moi
+T02172,tu_hoi,hieu_khai_niem,tu hoi nghia cua cum tu trong bai
+T00092,tu_hoi,tom_tat_dinh_huong,yeu cau tom tat bai giang
+T01207,tu_hoi,kiem_tra_hieu_bai,hoi xac nhan lai cach hieu ve kien truc
+T01135,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T00832,tu_hoi,hieu_khai_niem,xin vi du thuc te cua khai niem
+T01560,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T00782,neu_y_rieng,giai_quyet_bai_tap,giai thich su khac nhau de tra loi AI
+T01082,tu_hoi,hieu_khai_niem,tu hoi dinh nghia thuat ngu
+T00828,tu_hoi,tom_tat_dinh_huong,yeu cau tom tat 4 y chinh
+T02108,hoi_sau,giai_quyet_bai_tap,hoi moc thoi gian video giai thich cau sai
+T00295,ngoai_bai,khac,hoi thong tin so luong agent ho tro
+T01181,dap_ngan,giai_quyet_bai_tap,tra loi ngan cho cau hoi tinh huong
+T02180,bam_nut,hieu_khai_niem,cau mau bam nut giai thich doan bai
+T01332,coc_loc,tuong_tac_xa_giao,cum tu ngan khong ro nghia
+T01428,neu_y_rieng,giai_quyet_bai_tap,phan tich su khac biet co ly do ro rang
+T00396,hoi_sau,tom_tat_dinh_huong,hoi tiep noi dung bai hom qua
+T00362,ngoai_bai,tuong_tac_xa_giao,hoi danh tinh tro ly
