@@ -2,7 +2,7 @@
 
 | | Họ tên | GitHub |
 |---|---|---|
-| Người 1 | | |
+| Người 1 | Nguyễn Văn Ngọc Sơn (2A202603600) | |
 | Người 2 | | |
 | Người 3 | | |
 
