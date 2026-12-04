@@ -1,3 +1,4 @@
+
 # Prompt gắn nhãn
 
 **Model:** Gemini 4 Hydrogen · **Phạm vi:** mẫu ngẫu nhiên 300 tin (lọc bỏ 80 tài khoản `dev`, `labcoach-k3`, `(không ghi)` và `HV0C9965` từ 2.115 tài khoản còn 1.977 tin; chọn mẫu bằng `random.Random(2026).sample(chats, 300)`) · **Chạy bằng:** AI coding agent đọc theo lô 50 tin/lần
@@ -55,6 +56,7 @@ ma_tin,nhan_A,nhan_B,ly_do_ngan
 ## Phiên bản 2 (sau khi sửa)
 
 Đã sửa gì, vì sao: Dựa trên rà soát 15 tin đầu và các ranh giới dễ nhầm của bộ luật (không nhìn 15 tin sau khi sửa), bổ sung 3 điểm làm rõ trong Luật phân xử Bộ A:
+
 1. Hỏi lại gần y câu cũ (kể cả có từ nối như "thế", "vậy") vẫn là `tu_hoi`, không phải `hoi_sau` (khắc phục lỗi ở `T00288`).
 2. Làm rõ ranh giới `dap_ngan` vs `coc_loc`: cụm từ ngắn chọn phần/mục để trả lời câu hỏi gợi ý trước đó (dù `kieu = question` và `loi_ai` trống) là `dap_ngan`, không phải `coc_loc`.
 3. Nêu rõ ví dụ cho Luật 9: câu hỏi về lớp học (sĩ số, lịch học) hoặc kiến thức ngoài bài để học vẫn là `tu_hoi`, không xếp vào `ngoai_bai`.
