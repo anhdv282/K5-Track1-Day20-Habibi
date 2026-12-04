@@ -2,3 +2,8 @@
 __pycache__/
 .ipynb_checkpoints/
 *.zip
+
+# Chặng 3: file tạm có chữ người học, không nộp
+work/analysis/tmp/
+work/3-labeling/phieu_nguoi2.csv
+__pycache__/

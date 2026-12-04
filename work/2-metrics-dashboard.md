@@ -255,7 +255,9 @@ Chỉ giữ biểu đồ trả lời câu hỏi của sếp; mỗi biểu đồ 
 
 Biểu đồ "tăng trưởng bề mặt vs retention" đã chuyển xuống dưới phần B, ghi là **bằng chứng cho insight 1**.
 
-### C. Phân nhóm người dùng (điền ở Chặng 4)
+### C. Phân nhóm người dùng (Chặng 4)
+
+Đã vẽ trên dashboard: ba nhóm theo số ngày có hoạt động học và mức chủ động (Ghé qua 456 · Học đều 81 · Học chủ động 51, trên 588 người hoạt động), so với ba tính năng. Định nghĩa, bảng số và đọc kết quả ở [4-segments.md](4-segments.md).
 
 ### Ba insight
 
@@ -307,3 +309,20 @@ Hai nguồn đổi: (1) thống nhất định nghĩa "% dùng AI" (chat cùng k
 | WPL, M8, H3 | `so_hieu_bai_reviewed` mọi `che_do` | Chỉ `che_do = viet` | Đồng bộ với Core Action Card Sổ. **Số không đổi** (60 · 94 · 118; 25/313; 6 người): người có ôn tập được nhận xét đều đã có bản viết |
 | Insight 2, biểu đồ video | "không phát giây nào", "vấn đề nằm ở bấm phát", "người học bỏ dở ở đâu" | "log không ghi đoạn phát nào", "độ phủ theo vị trí" | Thiếu đoạn trong log ≠ hành vi thật. Số giữ nguyên (1.993/4.905 = 40,6%) |
 | M6 | "dừng do AI hỏi ngược" | "lần dừng trong 10 giây sau lời hỏi ngược" | Log không ghi nguyên nhân dừng. Số giữ nguyên (565/6.576 = 8,6%) |
+
+## Cập nhật từ nhãn Chặng 3 (mẫu 300 tin, nhãn model của nhóm trong `labels.csv`)
+
+Nguồn: [3-labeling/labels.csv](3-labeling/labels.csv) (mẫu ngẫu nhiên 300 tin của 05 sau lọc 80 tài khoản, cả kỳ 16/09–30/11; trên phiếu tay, model prompt v1 khớp nhãn chốt 27/30). Code: [analysis/chang3_dist.py](analysis/chang3_dist.py). Dashboard phần B thêm biểu đồ "Trợ giảng AI · mức hoạt động": mức 0: 35/300 = 11,7% · mức 1: 92/300 = 30,7% · mức 2: 107/300 = 35,7% · mức 3: 43/300 = 14,3% · mức 4: 23/300 = 7,7%.
+
+**Ba giả thuyết, xem lại với nhãn:**
+
+| Giả thuyết | Kiểm được bằng nhãn chưa? | Kết quả / còn chờ gì |
+|---|---|---|
+| H1 · xem hết trong tuần 0 → quay lại tuần 1 | Không cần nhãn: cả nguyên nhân lẫn kết quả đều là hành vi video | Giữ kết quả Chặng 2 (75/133 = 56,4% so với 80/371 = 21,6%, tương quan). Mẫu 300 tin quá thưa để thêm biến "tin mức ≥2 ở tuần 0" theo cohort; cần nhãn trên toàn bộ 05 |
+| H2 · trả lời bạn học AI → xem hết | **Một phần.** Nhãn tách được reply "có ý" (`neu_y_rieng`/`hoi_sau`) với reply ngắn hay lạc (`dap_ngan`/`coc_loc`/`ngoai_bai`) | Reply trong mẫu, từ 06/10: cặp người×video của reply có ý xem hết 17/18 = 94,4%, của reply ngắn 8/10 = 80,0%. Đúng hướng H2, nhưng n quá nhỏ. Chặng 4 bổ sung: ở 4 pro user, tin trả lời lời AI sâu 23/49 = 46,9% so với tin tự hỏi 22/108 = 20,4% (xem [4-segments.md](4-segments.md)) |
+| H3 · viết Sổ được nhận xét → quay lại tuần sau | Không: nhãn nằm trên chat, không trên Sổ | Vẫn chờ data: Sổ ra mắt 17/11, mới có 1 cặp tuần (6 người viết) |
+
+**Thẻ "% dùng trợ giảng AI" (175/588 = 29,8%, ≥1 tin tự viết từ 06/10):**
+- Định nghĩa đã **không tính** câu có tiền tố nút (64/300 tin mẫu, đều được gắn `bam_nut`). Theo quyết định của nhóm trong agreement.md, `bam_nut` và `coc_loc` **không** tính là "dùng".
+- Phần còn lọt vào tử số là tin không có tiền tố nhưng nhãn `bam_nut`/`coc_loc` (chép câu gợi ý, chào hỏi): 13/236 = 5,5% số tin tự viết trong mẫu. Giả định mỗi tin tự viết của một người độc lập và có cùng xác suất 5,5%: khoảng 2 người có mọi tin thuộc hai loại này, thẻ còn **khoảng 173/588 = 29,3%** (−0,5 điểm %). Bỏ thêm `ngoai_bai` thì còn khoảng 168/588 = 28,5%.
+- Thẻ gần như không đổi, nên **giữ 29,8%** và ghi chú phương án. Muốn ra số chính xác phải gắn nhãn toàn bộ tin tự viết của 588 người.

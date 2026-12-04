@@ -271,6 +271,10 @@ def run():
         opens = v04[(v04.su_kien == "video_opened") & v04.ma_hv.isin(B) & (v04.thoi_diem_vn >= START)]
         print("Lượt mở:", len(opens), "· lượt mở / cặp: TB", round(P.n_open.mean(), 2), "· trung vị", P.n_open.median(), "· max", int(P.n_open.max()))
         Pd = P[P.dur.notna()].copy()
+        # cho chang3_dist.py: chỉ mã người, mã video, độ phủ (không có chữ người học)
+        import os; os.makedirs("work/analysis/tmp", exist_ok=True)
+        Pd[["ma_hv", "video", "cov"]].to_csv("work/analysis/tmp/pairs_cov.csv", index=False)
+        pd.Series(sorted(B), name="ma_hv").to_csv("work/analysis/tmp/active_B.csv", index=False)
         n = len(Pd)
         print("Mẫu số cặp có độ dài:", n)
         Pn = P[P.dur.isna()]

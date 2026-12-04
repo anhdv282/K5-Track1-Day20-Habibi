@@ -51,6 +51,32 @@ def card(ax, title, value, sub, denom, compare, kind):
     ax.text(0.06, 0.11, compare, fontsize=9, color=MUTED, va="top", transform=ax.transAxes, style="italic")
 
 
+LABELS = "work/3-labeling/labels.csv"
+LEVEL_NAME = {0: "0 · không về bài\n(coc_loc, ngoai_bai)", 1: "1 · bị động\n(bam_nut, dap_ngan)", 2: "2 · chủ động\n(tu_hoi)",
+              3: "3 · đào sâu\n(hoi_sau)", 4: "4 · kiến tạo\n(neu_y_rieng)"}
+LEVEL = {"coc_loc": 0, "ngoai_bai": 0, "bam_nut": 1, "dap_ngan": 1, "tu_hoi": 2, "hoi_sau": 3, "neu_y_rieng": 4}
+
+
+def activity_levels():
+    """% tin theo mức 0–4 từ nhãn A của model (Chặng 3). None nếu chưa có nhãn."""
+    try:
+        lab = pd.read_csv(LABELS)
+    except FileNotFoundError:
+        return None
+    if lab.empty:
+        return None
+    t = lab.nhan_A.map(LEVEL).value_counts().reindex(range(5), fill_value=0)
+    out = pd.DataFrame({"so_tin": t.values, "pct": (t / t.sum() * 100).round(1).values}, index=[LEVEL_NAME[k] for k in t.index])
+    return out
+
+
+def segments():
+    try:
+        return pd.read_csv("work/analysis/chang4_segments.csv", index_col=0)
+    except FileNotFoundError:
+        return None
+
+
 def build(agg, c05, e08, n07, out_png, out_html):
     Pd, B, EX = agg["Pd"], agg["B"], agg["EX"]
     weekly, pc, tab = agg["weekly"], agg["pc_learn"], agg["tab_learn"]
@@ -120,9 +146,9 @@ def build(agg, c05, e08, n07, out_png, out_html):
     so_daily.index.name = "ngay"
 
     # ---------- vẽ
-    fig = plt.figure(figsize=(22, 32), dpi=100, facecolor="#f8fafc")
-    gs = fig.add_gridspec(10, 6, height_ratios=[0.45, 1.0, 1.0, 0.18, 2.0, 0.3, 2.0, 0.22, 1.9, 0.6], hspace=0.5, wspace=0.4,
-                          left=0.07, right=0.95, top=0.978, bottom=0.015)
+    fig = plt.figure(figsize=(22, 36), dpi=100, facecolor="#f8fafc")
+    gs = fig.add_gridspec(10, 6, height_ratios=[0.45, 1.0, 1.0, 0.18, 2.0, 0.3, 2.0, 0.22, 1.9, 2.0], hspace=0.5, wspace=0.4,
+                          left=0.07, right=0.95, top=0.978, bottom=0.04)
     t = fig.add_subplot(gs[0, :]); t.set_axis_off()
     t.text(0, 1.0, "Preclass · Sản phẩm có giúp người học chuẩn bị trước buổi lớp không?", fontsize=24, weight="bold", color=INK, va="top")
     t.text(0, 0.5, f"Data 06/10–30/11/2026 (bản xuất 30/11) · đã loại {len(EX)} tài khoản (dev, labcoach-k3, (không ghi), 1 tài khoản giống QA) · "
@@ -133,7 +159,7 @@ def build(agg, c05, e08, n07, out_png, out_html):
         ax = fig.add_subplot(gs[1 + i // 3, (i % 3) * 2:(i % 3) * 2 + 2])
         card(ax, *cd)
     a = fig.add_subplot(gs[3, :]); a.set_axis_off()
-    a.text(0, 0.5, "B · Theo tính năng (3 tính năng) và retention theo cohort", fontsize=17, weight="bold", color=INK, va="center")
+    a.text(0, 0.5, "B · Theo tính năng (3 tính năng), retention theo cohort, mức hoạt động với trợ giảng AI", fontsize=17, weight="bold", color=INK, va="center")
 
     def style(ax, title, q, note=None, note_y=-0.2):
         ax.set_title(title, fontsize=13.5, weight="bold", color=INK, loc="left", pad=24)
@@ -186,7 +212,7 @@ def build(agg, c05, e08, n07, out_png, out_html):
           "Số người khác nhau mỗi ngày (08, sau lọc):\nmở sổ → viết và được nhận xét → viết lại", note_y=-0.2)
 
     # Cohort heatmap
-    ax = fig.add_subplot(gs[6, 1:5])
+    ax = fig.add_subplot(gs[6, 0:3])
     big = tab[tab.co_cohort >= 20].index
     H = pc.loc[big, [k for k in (0, 1, 2, 3) if k in pc.columns]]
     im = ax.imshow(H.values.astype(float), cmap="Blues", vmin=0, vmax=100, aspect="auto")
@@ -206,6 +232,24 @@ def build(agg, c05, e08, n07, out_png, out_html):
           "% cohort có hoạt động học (luật N5-B) ở tuần thứ k. Cohort = tuần (T2–CN) của dấu vết đầu tiên, không phải ngày tạo tài khoản; "
           "chỉ cohort ≥20 người", note_y=-0.1)
     ax.grid(False)
+
+    # Trợ giảng AI · mức hoạt động theo nhãn A (Chặng 3, model prompt v1)
+    lvl = activity_levels()
+    if lvl is not None:
+        ax = fig.add_subplot(gs[6, 3:6])
+        ps = ax.get_position(); ax.set_position([ps.x0 + 0.08, ps.y0, ps.width - 0.08, ps.height])  # chừa chỗ cho nhãn trục
+        n = int(lvl.so_tin.sum())
+        cols = ["#cbd5e1", "#93c5fd", "#60a5fa", "#2563eb", "#1e3a8a"]
+        ys = np.arange(len(lvl))[::-1]
+        ax.barh(ys, lvl.pct, color=cols, height=0.6)
+        for y, (_, rw) in zip(ys, lvl.iterrows()):
+            ax.text(rw.pct + 0.8, y, f"{rw.pct:.0f}% ({int(rw.so_tin)}/{n})", va="center", fontsize=11, color=INK)
+        ax.set_yticks(ys, lvl.index); ax.set_xlim(0, max(lvl.pct) * 1.35); ax.set_xlabel("% số tin trong mẫu")
+        ax.tick_params(axis="y", labelsize=10.5)
+        style(ax, "Trợ giảng AI · mức hoạt động trong tin nhắn", "người học dùng AI chủ động tới đâu?",
+              f"Mẫu ngẫu nhiên {n} tin của 05 (lọc 80 tài khoản), cả kỳ 05. Nhãn A do model gắn (prompt.md);\n"
+              "trên 30 tin phiếu tay, model prompt v1 khớp nhãn chốt 27/30.", note_y=-0.1)
+        ax.grid(axis="y", visible=False)
 
     hd = fig.add_subplot(gs[7, :]); hd.set_axis_off()
     hd.text(0, 0.5, "Bằng chứng cho insight 1 (không thuộc phần B)", fontsize=15, weight="bold", color=INK, va="center")
@@ -230,12 +274,37 @@ def build(agg, c05, e08, n07, out_png, out_html):
     style(ax, "Insight 1 · Tăng trưởng bề mặt", "người mới tăng vọt tuần 09/11 có đi kèm giữ chân tốt hơn không?",
           "Cột: số người theo tuần (người hoạt động, luật N5-B). Đường đỏ: % W1 của cohort tuần đó (chỉ cohort ≥20 người)", note_y=-0.1)
 
-    # Part C
-    ax = fig.add_subplot(gs[9, :]); ax.set_axis_off()
-    ax.add_patch(FancyBboxPatch((0.0, 0.05), 1.0, 0.85, boxstyle="round,pad=0.005", fc="white", ec=GRID, lw=2, ls="--",
-                                transform=ax.transAxes))
-    ax.text(0.5, 0.55, "C · Phân nhóm người dùng (Chặng 4)", ha="center", fontsize=18, color=MUTED, weight="bold", transform=ax.transAxes)
-    ax.text(0.5, 0.3, "Để trống, điền ở Chặng 4 (ma trận retention × engagement)", ha="center", fontsize=12, color=MUTED, transform=ax.transAxes)
+    # Part C · phân nhóm (Chặng 4, chang4.py ghi work/analysis/chang4_segments.csv)
+    seg = segments()
+    ax = fig.add_subplot(gs[9, :]) if seg is None else fig.add_subplot(gs[9, 0:4])
+    if seg is None:
+        ax.set_axis_off()
+        ax.text(0.5, 0.5, "C · Phân nhóm người dùng: chạy chang4.py", ha="center", fontsize=16, color=MUTED, transform=ax.transAxes)
+    else:
+        mets = [("pct_cap_xem_het", "% cặp người×video xem hết (≥90%)", "cap_xem_het", "cap_video"),
+                ("pct_tu_viet", "% người có tin tự viết cho AI", "nguoi_tu_viet", "so_nguoi"),
+                ("pct_reply", "% người trả lời lời AI (reply)", "nguoi_reply_ai", "so_nguoi"),
+                ("pct_so", "% người có Sổ được nhận xét", "nguoi_so_nhan_xet", "so_nguoi")]
+        cols = ["#93c5fd", C_MAIN, C_ALT, C_OK]
+        xs = np.arange(len(seg)); w = 0.2
+        for i, ((k, lab, a, b), col) in enumerate(zip(mets, cols)):
+            v = seg[a] / seg[b] * 100
+            bars = ax.bar(xs + (i - 1.5) * w, v, w, color=col, label=lab)
+            for x, y, na, nb in zip(xs + (i - 1.5) * w, v, seg[a], seg[b]):
+                ax.text(x, y + 1.2, f"{y:.0f}%\n{int(na)}/{int(nb)}", ha="center", fontsize=8.5, color=INK)
+        ax.set_xticks(xs, [f"{i}\n{int(r.so_nguoi)} người · {r.pct_nguoi_hd:.1f}% người hoạt động" for i, r in seg.iterrows()], fontsize=10.5)
+        ax.set_ylim(0, 100); ax.set_ylabel("%"); ax.legend(fontsize=9.5, frameon=False, loc="upper left", ncol=2)
+        style(ax, "C · Phân nhóm người dùng × ba tính năng", "nhóm nào dùng tính năng nào, pro user khác số đông ở đâu?",
+              "588 người hoạt động (N2-B), kỳ 06/10–30/11. Ghé qua: <3 ngày có hoạt động học · Học đều: ≥3 ngày, chưa chủ động · "
+              "Học chủ động: ≥3 ngày VÀ (≥5 tin tự viết HOẶC ≥2 reply bạn học AI HOẶC ≥1 Sổ được nhận xét).\n"
+              "Cột AI và Sổ là trục dùng để chia nhóm nên khác nhau là đương nhiên; cột xem hết KHÔNG dùng để chia nhóm.", note_y=-0.2)
+        ax2 = fig.add_subplot(gs[9, 4:6]); ax2.set_axis_off()
+        ax2.text(0, 0.95, "Đọc phần C", fontsize=13.5, weight="bold", color=INK, va="top", transform=ax2.transAxes)
+        ax2.text(0, 0.82, "• Học đều xem hết 62,5%, pro user 59,8%:\n  hỏi AI nhiều KHÔNG đi kèm xem hết nhiều hơn.\n\n"
+                 "• 4 pro user đọc kỹ (157 tin, nhãn A):\n  45/157 = 28,7% tin hoi_sau/neu_y_rieng;\n  "
+                 "khi trả lời bạn học AI: 23/49 = 46,9%.\n  1/4 người chủ yếu nhắn nhiều, nông\n  (15/49 tin mức 0).\n\n"
+                 "• Học đều: chỉ 4/81 người từng reply AI.",
+                 fontsize=11, color=INK, va="top", transform=ax2.transAxes, linespacing=1.4)
     fig.savefig(out_png, facecolor=fig.get_facecolor())
     plt.close(fig)
 
@@ -253,7 +322,11 @@ def build(agg, c05, e08, n07, out_png, out_html):
         ("B · Sổ hiểu bài · theo ngày từ 17/11 — trả lời: từ ngày ra mắt, bao nhiêu người dùng, dùng tới đâu?", so_daily.to_html()),
         ("B · Cohort retention · số tuyệt đối — trả lời: người mới mỗi tuần còn quay lại học không?", tab_out.to_html()),
         ("B · Cohort retention · %", pc_out.to_html()),
+        ("B · Trợ giảng AI · mức hoạt động (nhãn A do model gắn, mẫu 300 tin, labels.csv) — trả lời: người học dùng AI chủ động tới đâu?",
+         activity_levels().rename(index=lambda x: x.replace(chr(10), " ")).to_html() if activity_levels() is not None else "<p>chưa có nhãn</p>"),
         ("Bằng chứng insight 1 · Theo tuần: WAU, North Star, người mới", wk_out.to_html()),
+        ("C · Phân nhóm người dùng × ba tính năng (chang4.py) — trả lời: nhóm nào dùng tính năng nào?",
+         segments().to_html() if segments() is not None else "<p>chưa chạy chang4.py</p>"),
         ("Phụ lục · N1 · So phương án lọc", agg["n1"].round(1).to_html()),
     ]
     html = ["<!DOCTYPE html><html lang='vi'><head><meta charset='utf-8'><title>Preclass · Chặng 2 · bảng tổng hợp</title>",
