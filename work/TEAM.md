@@ -3,7 +3,7 @@
 | | Họ tên | GitHub |
 |---|---|---|
 | Người 1 | Nguyễn Văn Ngọc Sơn (2A202603600) | [kynnnS](https://github.com/kynnnS) |
-| Người 2 | _(điền họ tên, mã HV)_ | [anhdv282](https://github.com/anhdv282) |
+| Người 2 | Đặng Việt Anh (2A202603685) | [anhdv282](https://github.com/anhdv282) |
 | Người 3 | _(điền họ tên, mã HV)_ | [NguyenNgocHieu03502](https://github.com/NguyenNgocHieu03502) |
 
 ## Ai làm phần nào
